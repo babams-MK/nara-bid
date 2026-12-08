@@ -1,117 +1,7 @@
 {
-  "updatedAt": "2026-12-08 23:15:24",
+  "updatedAt": "2026-12-09 00:33:58",
   "totalCount": 100,
   "bids": [
-    {
-      "bidNo": "R26BK01881871-000",
-      "title": "(긴급)2027년 창원소방본부 찾아가는 상담실 운영(창원소방본부)",
-      "agency": "경상남도 창원시 창원소방본부",
-      "noticeDate": "2026-12-05 01:03:20",
-      "closeDate": "2026-12-16 10:00:00",
-      "price": "207312727",
-      "method": "제한경쟁",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881871&bidPbancOrd=000"
-    },
-    {
-      "bidNo": "R26BK01880539-000",
-      "title": "탄천센터 수질TMS 유지관리 용역",
-      "agency": "서울물재생시설공단",
-      "noticeDate": "2026-12-05 01:15:07",
-      "closeDate": "2026-12-16 17:00:00",
-      "price": "139240909",
-      "method": "제한경쟁",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880539&bidPbancOrd=000"
-    },
-    {
-      "bidNo": "R26BK01877777-000",
-      "title": "예술의전당 기획공연 무대세트 보관창고 임차",
-      "agency": "예술의전당",
-      "noticeDate": "2026-12-05 10:14:13",
-      "closeDate": "2026-12-15 10:00:00",
-      "price": "108000000",
-      "method": "제한경쟁",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877777&bidPbancOrd=000"
-    },
-    {
-      "bidNo": "R26BK01881914-000",
-      "title": "2027년 예산군 행정업무용 전산장비 유지보수 용역 수의(2인 이상) 견적제출 안내공고",
-      "agency": "충청남도 예산군",
-      "noticeDate": "2026-12-05 10:43:08",
-      "closeDate": "2026-12-11 16:00:00",
-      "price": "45363636",
-      "method": "수의계약",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881914&bidPbancOrd=000"
-    },
-    {
-      "bidNo": "R26BK01878381-000",
-      "title": "2027 예산군 정보시스템 통합 유지보수 용역 수의(2인 이상) 견적제출 안내공고",
-      "agency": "충청남도 예산군",
-      "noticeDate": "2026-12-05 10:50:04",
-      "closeDate": "2026-12-11 16:00:00",
-      "price": "69233636",
-      "method": "수의계약",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878381&bidPbancOrd=000"
-    },
-    {
-      "bidNo": "R26BK01877777-001",
-      "title": "예술의전당 기획공연 무대세트 보관창고 임차",
-      "agency": "예술의전당",
-      "noticeDate": "2026-12-05 10:52:16",
-      "closeDate": "2026-12-15 10:00:00",
-      "price": "108000000",
-      "method": "제한경쟁",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877777&bidPbancOrd=001"
-    },
-    {
-      "bidNo": "R26BK01881917-000",
-      "title": "2027년 예산군 대표 누리집 콘텐츠 유지보수 용역 수의(2인 이상) 견적제출 안내공고",
-      "agency": "충청남도 예산군",
-      "noticeDate": "2026-12-05 10:56:38",
-      "closeDate": "2026-12-11 16:00:00",
-      "price": "45645455",
-      "method": "수의계약",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881917&bidPbancOrd=000"
-    },
-    {
-      "bidNo": "R26BK01881630-000",
-      "title": "2027년 KBO Next-Level Training Camp",
-      "agency": "(사)한국야구위원회",
-      "noticeDate": "2026-12-05 14:49:53",
-      "closeDate": "",
-      "price": "1278909091",
-      "method": "일반경쟁",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881630&bidPbancOrd=000"
-    },
-    {
-      "bidNo": "R26BK01882144-000",
-      "title": "2027~2028년도 의정부문화관광재단 청소·경비 용역 계약",
-      "agency": "재단법인 의정부문화관광재단",
-      "noticeDate": "2026-12-05 17:43:54",
-      "closeDate": "2026-12-14 10:00:00",
-      "price": "1147376365",
-      "method": "제한경쟁",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01882144&bidPbancOrd=000"
-    },
-    {
-      "bidNo": "R26BK01882204-000",
-      "title": "2027년 폐매트리스 폐기물 위탁처리 용역(긴급)",
-      "agency": "서울특별시 중랑구",
-      "noticeDate": "2026-12-05 23:06:37",
-      "closeDate": "2026-12-11 10:00:00",
-      "price": "208800000",
-      "method": "일반경쟁",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01882204&bidPbancOrd=000"
-    },
-    {
-      "bidNo": "R26BK01882212-000",
-      "title": "2027년 폐합성수지류 등 폐기물 위탁처리 용역1 (긴급)",
-      "agency": "서울특별시 중랑구",
-      "noticeDate": "2026-12-05 23:50:30",
-      "closeDate": "2026-12-11 10:00:00",
-      "price": "694830000",
-      "method": "일반경쟁",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01882212&bidPbancOrd=000"
-    },
     {
       "bidNo": "R26BK01882235-000",
       "title": "2027년 가축분뇨슬러지 위탁처리용역(단가계약)",
@@ -1001,6 +891,116 @@
       "price": "86535455",
       "method": "수의계약",
       "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01882867&bidPbancOrd=000"
+    },
+    {
+      "bidNo": "R26BK01882598-000",
+      "title": "(2027년~2029년) 충북대학교 전산자원 통합유지보수",
+      "agency": "충북대학교",
+      "noticeDate": "2026-12-07 09:36:21",
+      "closeDate": "2027-01-19 10:00:00",
+      "price": "3414295909",
+      "method": "제한경쟁",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01882598&bidPbancOrd=000"
+    },
+    {
+      "bidNo": "R26BK01870456-001",
+      "title": "2027~2028년 파주시민회관 청소 용역",
+      "agency": "재단법인파주문화재단",
+      "noticeDate": "2026-12-07 09:36:31",
+      "closeDate": "2026-12-09 10:00:00",
+      "price": "243550909",
+      "method": "제한경쟁",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870456&bidPbancOrd=001"
+    },
+    {
+      "bidNo": "R26BK01865321-000",
+      "title": "2027년~2028년 신장1동 행정복지센터 및 건강생활지원센터 청사 청소 용역(장기계속계약)",
+      "agency": "경기도 오산시",
+      "noticeDate": "2026-12-07 09:36:52",
+      "closeDate": "2026-12-14 10:00:00",
+      "price": "191508000",
+      "method": "제한경쟁",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865321&bidPbancOrd=000"
+    },
+    {
+      "bidNo": "R26BK01882872-000",
+      "title": "AI 자율실험실 설계 용역",
+      "agency": "한국생산기술연구원",
+      "noticeDate": "2026-12-07 09:37:56",
+      "closeDate": "2026-12-18 12:00:00",
+      "price": "45000000",
+      "method": "제한경쟁",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01882872&bidPbancOrd=000"
+    },
+    {
+      "bidNo": "R26BK01882682-000",
+      "title": "2027년도 국립고궁박물관 전산장비 통합 유지보수",
+      "agency": "국가유산청 국립고궁박물관",
+      "noticeDate": "2026-12-07 09:38:12",
+      "closeDate": "2026-12-14 14:00:00",
+      "price": "150000000",
+      "method": "수의계약",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01882682&bidPbancOrd=000"
+    },
+    {
+      "bidNo": "R26BK01882894-000",
+      "title": "2027년 건설재해예방 기술지도 용역(교통분야)",
+      "agency": "서울특별시 도로사업소 남부도로사업소",
+      "noticeDate": "2026-12-07 09:40:36",
+      "closeDate": "2026-12-15 10:00:00",
+      "price": "24480000",
+      "method": "수의계약",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01882894&bidPbancOrd=000"
+    },
+    {
+      "bidNo": "R26BK01882910-000",
+      "title": "2027년 평내체육문화센터 환경·로커관리 용역",
+      "agency": "남양주도시공사",
+      "noticeDate": "2026-12-07 09:40:43",
+      "closeDate": "2026-12-15 10:00:00",
+      "price": "408278500",
+      "method": "제한경쟁",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01882910&bidPbancOrd=000"
+    },
+    {
+      "bidNo": "R26BK01882924-000",
+      "title": "[혁신]AIㆍDX 전환 교육체제 구축 및 디지털 역량 강화 콘텐츠 개발 용역",
+      "agency": "대구보건대학산학협력단",
+      "noticeDate": "2026-12-07 09:41:23",
+      "closeDate": "",
+      "price": "86363636",
+      "method": "제한경쟁",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01882924&bidPbancOrd=000"
+    },
+    {
+      "bidNo": "R26BK01882788-000",
+      "title": "[경쟁입찰] 한전 그룹웨어 IT시스템 유지운영 인력지원",
+      "agency": "한전KDN(주)",
+      "noticeDate": "2026-12-07 09:41:40",
+      "closeDate": "2026-12-15 11:00:00",
+      "price": "390267000",
+      "method": "일반경쟁",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01882788&bidPbancOrd=000"
+    },
+    {
+      "bidNo": "R26BK01882933-000",
+      "title": "2027년 노원자원회수시설 에너지회수효율 산정 계측기 현장점검 용역",
+      "agency": "동부엔텍 주식회사",
+      "noticeDate": "2026-12-07 09:41:53",
+      "closeDate": "2026-12-11 10:00:00",
+      "price": "19630000",
+      "method": "수의계약",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01882933&bidPbancOrd=000"
+    },
+    {
+      "bidNo": "R26BK01882825-000",
+      "title": "강원대학교 삼척생활관 인터넷 서비스 위탁 운영 입찰 공고",
+      "agency": "강원대학교 삼척캠퍼스",
+      "noticeDate": "2026-12-07 09:42:14",
+      "closeDate": "2026-12-18 10:00:00",
+      "price": "92400000",
+      "method": "제한경쟁",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01882825&bidPbancOrd=000"
     }
   ]
 }
