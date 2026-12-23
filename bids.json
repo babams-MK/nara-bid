@@ -1,237 +1,7 @@
 {
-  "updatedAt": "2026-12-23 22:53:18",
+  "updatedAt": "2026-12-24 05:28:44",
   "totalCount": 100,
   "bids": [
-    {
-      "bidNo": "R26BK01915709-000",
-      "title": "2026년 OTT특화 콘텐츠 제작지원(IP확보형) 녹음 용역",
-      "agency": "(주)아이엠티브이",
-      "noticeDate": "2026-12-20 08:55:51",
-      "closeDate": "2026-12-31 10:00:00",
-      "price": "40000000",
-      "method": "제한경쟁",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915709&bidPbancOrd=000"
-    },
-    {
-      "bidNo": "R26BK01913662-000",
-      "title": "2027학년도 인천청인학교 통학버스 임차용역",
-      "agency": "인천광역시교육청 인천청인학교",
-      "noticeDate": "2026-12-20 10:24:15",
-      "closeDate": "2026-12-28 10:00:00",
-      "price": "758597509",
-      "method": "일반경쟁",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01913662&bidPbancOrd=000"
-    },
-    {
-      "bidNo": "R26BK01913662-001",
-      "title": "2027학년도 인천청인학교 통학버스 임차용역",
-      "agency": "인천광역시교육청 인천청인학교",
-      "noticeDate": "2026-12-20 10:42:12",
-      "closeDate": "2026-12-28 10:00:00",
-      "price": "758597509",
-      "method": "일반경쟁",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01913662&bidPbancOrd=001"
-    },
-    {
-      "bidNo": "R26BK01915748-000",
-      "title": "2027년 화천군 CCTV 통합관제센터 통합 유지보수 용역",
-      "agency": "강원특별자치도 화천군",
-      "noticeDate": "2026-12-20 12:29:00",
-      "closeDate": "2026-12-28 16:00:00",
-      "price": "90650000",
-      "method": "수의계약",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915748&bidPbancOrd=000"
-    },
-    {
-      "bidNo": "R26BK01913518-000",
-      "title": "2027년 한국소리문화의전당 시설관리 용역(수의계약 안내)",
-      "agency": "한국소리문화의전당 수탁운영학교법인 우석학원",
-      "noticeDate": "2026-12-20 13:10:40",
-      "closeDate": "2026-12-24 11:00:00",
-      "price": "459950909",
-      "method": "수의계약",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01913518&bidPbancOrd=000"
-    },
-    {
-      "bidNo": "R26BK01913518-001",
-      "title": "2027년 한국소리문화의전당 시설관리 용역(수의계약 안내)",
-      "agency": "한국소리문화의전당 수탁운영학교법인 우석학원",
-      "noticeDate": "2026-12-20 13:22:03",
-      "closeDate": "2026-12-24 11:00:00",
-      "price": "459950909",
-      "method": "수의계약",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01913518&bidPbancOrd=001"
-    },
-    {
-      "bidNo": "R26BK01913518-002",
-      "title": "2027년 한국소리문화의전당 시설관리 용역(수의계약 안내)",
-      "agency": "한국소리문화의전당 수탁운영학교법인 우석학원",
-      "noticeDate": "2026-12-20 13:25:00",
-      "closeDate": "2026-12-23 11:00:00",
-      "price": "459950909",
-      "method": "수의계약",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01913518&bidPbancOrd=002"
-    },
-    {
-      "bidNo": "R26BK01915752-000",
-      "title": "2027년 유기동물 사체 위탁처리 용역(단가계약)",
-      "agency": "경상남도 창녕군 농업기술센터",
-      "noticeDate": "2026-12-20 13:25:05",
-      "closeDate": "2026-12-28 12:00:00",
-      "price": "26181818",
-      "method": "수의계약",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915752&bidPbancOrd=000"
-    },
-    {
-      "bidNo": "R26BK01915784-000",
-      "title": "2027년 김해시 차랑 임차 용역_전자수의시담",
-      "agency": "경상남도 김해시",
-      "noticeDate": "2026-12-20 14:20:20",
-      "closeDate": "2026-12-21 18:00:00",
-      "price": "102109091",
-      "method": "수의계약",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915784&bidPbancOrd=000"
-    },
-    {
-      "bidNo": "R26BK01915789-000",
-      "title": "2027년 생활폐기물 수집·운반 및 가로청소 대행용역(1구역)_전자수의시담",
-      "agency": "경상남도 김해시",
-      "noticeDate": "2026-12-20 14:25:40",
-      "closeDate": "2026-12-21 18:00:00",
-      "price": "9076668000",
-      "method": "수의계약",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915789&bidPbancOrd=000"
-    },
-    {
-      "bidNo": "R26BK01915792-000",
-      "title": "2027년 생활폐기물 수집·운반 및 가로청소 대행용역(2구역)_전자수의시담",
-      "agency": "경상남도 김해시",
-      "noticeDate": "2026-12-20 14:28:55",
-      "closeDate": "2026-12-21 18:00:00",
-      "price": "10999956000",
-      "method": "수의계약",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915792&bidPbancOrd=000"
-    },
-    {
-      "bidNo": "R26BK01915795-000",
-      "title": "2027년 생활폐기물 수집·운반 및 가로청소 대행용역(3구역)_전자수의시담",
-      "agency": "경상남도 김해시",
-      "noticeDate": "2026-12-20 14:31:52",
-      "closeDate": "2026-12-22 17:00:00",
-      "price": "11577240000",
-      "method": "수의계약",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915795&bidPbancOrd=000"
-    },
-    {
-      "bidNo": "R26BK01915798-000",
-      "title": "2027년 생활폐기물 수집·운반 및 가로청소 대행용역(4구역)_전자수의시담",
-      "agency": "경상남도 김해시",
-      "noticeDate": "2026-12-20 14:35:32",
-      "closeDate": "2026-12-21 18:00:00",
-      "price": "9027756000",
-      "method": "수의계약",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915798&bidPbancOrd=000"
-    },
-    {
-      "bidNo": "R26BK01915803-000",
-      "title": "2027년 생활폐기물 수집·운반 및 가로청소 대행용역(5구역)_전자수의시담",
-      "agency": "경상남도 김해시",
-      "noticeDate": "2026-12-20 14:38:35",
-      "closeDate": "2026-12-21 18:00:00",
-      "price": "10152168000",
-      "method": "수의계약",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915803&bidPbancOrd=000"
-    },
-    {
-      "bidNo": "R26BK01915811-000",
-      "title": "2027년도 반도노인요양원 세탁물 전량처리 위탁 용역업체 선정",
-      "agency": "사회복지법인 반도",
-      "noticeDate": "2026-12-20 15:30:59",
-      "closeDate": "",
-      "price": "33381818",
-      "method": "제한경쟁",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915811&bidPbancOrd=000"
-    },
-    {
-      "bidNo": "R26BK01915861-000",
-      "title": "2027년 세외수입 체납자 전자예금압류시스템 이용(단가계약)",
-      "agency": "충청북도 청주시",
-      "noticeDate": "2026-12-20 16:34:44",
-      "closeDate": "2026-12-22 15:00:00",
-      "price": "40909091",
-      "method": "수의계약",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915861&bidPbancOrd=000"
-    },
-    {
-      "bidNo": "R26BK01915857-000",
-      "title": "가례면 기초생활거점조성사업(2단계) 지역역량강화 용역",
-      "agency": "한국농어촌공사 경남지역본부 의령지사",
-      "noticeDate": "2026-12-20 17:03:38",
-      "closeDate": "2027-02-02 10:00:00",
-      "price": "1440479091",
-      "method": "일반경쟁",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915857&bidPbancOrd=000"
-    },
-    {
-      "bidNo": "R26BK01915882-000",
-      "title": "2027년 재활용품 인공지능 자원회수기기(네프론) 유지관리 용역",
-      "agency": "경기도 이천시",
-      "noticeDate": "2026-12-20 17:16:14",
-      "closeDate": "2027-12-21 15:00:00",
-      "price": "47273673",
-      "method": "수의계약",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915882&bidPbancOrd=000"
-    },
-    {
-      "bidNo": "R26BK01915880-000",
-      "title": "정향효마을 위탁급식 운영업체 선정",
-      "agency": "정향효마을",
-      "noticeDate": "2026-12-20 17:18:53",
-      "closeDate": "2026-12-31 10:00:00",
-      "price": "333773182",
-      "method": "제한경쟁",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915880&bidPbancOrd=000"
-    },
-    {
-      "bidNo": "R26BK01915353-000",
-      "title": "(입찰대행)성산면 산곡지구 농촌공간정비사업 석면철거공사 지정폐기물 처리용역",
-      "agency": "전북특별자치도 군산시",
-      "noticeDate": "2026-12-20 18:44:49",
-      "closeDate": "2026-12-24 10:00:00",
-      "price": "91330909",
-      "method": "수의계약",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915353&bidPbancOrd=000"
-    },
-    {
-      "bidNo": "R26BK01915925-000",
-      "title": "2027~2028년 경상북도 어업기술원 청소용역",
-      "agency": "경상북도 환동해지역본부 어업기술원",
-      "noticeDate": "2026-12-20 19:09:49",
-      "closeDate": "2026-12-28 10:00:00",
-      "price": "51447273",
-      "method": "제한경쟁",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915925&bidPbancOrd=000"
-    },
-    {
-      "bidNo": "R26BK01915933-000",
-      "title": "2027~2028년 경상북도 어업기술원 이웃어촌지원센터 청소용역",
-      "agency": "경상북도 환동해지역본부 어업기술원",
-      "noticeDate": "2026-12-20 19:17:00",
-      "closeDate": "2026-12-28 10:00:00",
-      "price": "44563636",
-      "method": "제한경쟁",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915933&bidPbancOrd=000"
-    },
-    {
-      "bidNo": "R26BK01915946-000",
-      "title": "2027년 양식장 정보 통합관리시스템 유지관리",
-      "agency": "해양수산부 국립수산과학원",
-      "noticeDate": "2026-12-20 21:23:09",
-      "closeDate": "2026-12-21 16:00:00",
-      "price": "90909091",
-      "method": "수의계약",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915946&bidPbancOrd=000"
-    },
     {
       "bidNo": "R26BK01915254-001",
       "title": "2027년 가연성 생활폐기물 적환(상차) 및 운반 대행 용역",
@@ -1001,6 +771,236 @@
       "price": "616909091",
       "method": "일반경쟁",
       "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01907060&bidPbancOrd=001"
+    },
+    {
+      "bidNo": "R26BK01916102-000",
+      "title": "2027년 상이군경복지회관 외부운반위탁급식 입찰공고",
+      "agency": "대한상이군경회 부산지부",
+      "noticeDate": "2026-12-21 09:42:50",
+      "closeDate": "2026-12-28 18:00:00",
+      "price": "57600000",
+      "method": "수의계약",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916102&bidPbancOrd=000"
+    },
+    {
+      "bidNo": "R26BK01916135-000",
+      "title": "2027학년도 성동초등학교 방과후교실 프로그램 운영 용역(긴급)",
+      "agency": "서울특별시성동교육청 성동초등학교",
+      "noticeDate": "2026-12-21 09:44:37",
+      "closeDate": "2027-01-04 10:00:00",
+      "price": "214995200",
+      "method": "제한경쟁",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916135&bidPbancOrd=000"
+    },
+    {
+      "bidNo": "R26BK01914594-000",
+      "title": "2027년 화성시 만세구 무료 공영주차장 환경정비용역",
+      "agency": "경기도 화성시 만세구",
+      "noticeDate": "2026-12-21 09:45:15",
+      "closeDate": "2026-12-22 12:00:00",
+      "price": "104545455",
+      "method": "수의계약",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01914594&bidPbancOrd=000"
+    },
+    {
+      "bidNo": "R26BK01914495-000",
+      "title": "2027학년도 서울청량초등학교 방과후·맞춤형 프로그램 운영 용역 2단계(규격‧가격동시) 입찰공고",
+      "agency": "서울특별시동부교육청 서울청량초등학교",
+      "noticeDate": "2026-12-21 09:46:02",
+      "closeDate": "2027-01-12 10:00:00",
+      "price": "494299000",
+      "method": "제한경쟁",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01914495&bidPbancOrd=000"
+    },
+    {
+      "bidNo": "R26BK01916002-000",
+      "title": "2027학년도 관악고등학교 학교급식 일부위탁 용역",
+      "agency": "서울특별시교육청 관악고등학교",
+      "noticeDate": "2026-12-21 09:47:10",
+      "closeDate": "2027-01-12 16:00:00",
+      "price": "335810164",
+      "method": "제한경쟁",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916002&bidPbancOrd=000"
+    },
+    {
+      "bidNo": "R26BK01914322-000",
+      "title": "2027년 공무원 다면평가 대행 용역",
+      "agency": "경기도 의회사무처",
+      "noticeDate": "2026-12-21 09:47:16",
+      "closeDate": "2026-12-28 10:00:00",
+      "price": "30909091",
+      "method": "수의계약",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01914322&bidPbancOrd=000"
+    },
+    {
+      "bidNo": "R26BK01915989-000",
+      "title": "2027학년도 인천해사고 원어민 원격 화상 해사영어 교육 용역",
+      "agency": "해양수산부 인천해사고등학교",
+      "noticeDate": "2026-12-21 09:47:42",
+      "closeDate": "2027-01-04 10:00:00",
+      "price": "69163636",
+      "method": "일반경쟁",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915989&bidPbancOrd=000"
+    },
+    {
+      "bidNo": "R26BK01915514-000",
+      "title": "2027년 국가하천 장비임차 용역(연간단가)",
+      "agency": "경기도 광명시",
+      "noticeDate": "2026-12-21 09:48:06",
+      "closeDate": "2026-12-28 10:00:00",
+      "price": "47375455",
+      "method": "수의계약",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915514&bidPbancOrd=000"
+    },
+    {
+      "bidNo": "R26BK01913403-001",
+      "title": "차량용 요소 타소비축 관리용역 계약요청(롯데)",
+      "agency": "조달청",
+      "noticeDate": "2026-12-21 09:48:59",
+      "closeDate": "2026-12-22 11:00:00",
+      "price": "342904245",
+      "method": "수의계약",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01913403&bidPbancOrd=001"
+    },
+    {
+      "bidNo": "R26BK01916087-001",
+      "title": "2027학년도 성동초등학교 학교 특색 영어 방과후교실 운영용역 입찰공고(긴급)",
+      "agency": "서울특별시성동교육청 성동초등학교",
+      "noticeDate": "2026-12-21 09:49:52",
+      "closeDate": "2027-01-04 11:00:00",
+      "price": "462648600",
+      "method": "제한경쟁",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916087&bidPbancOrd=001"
+    },
+    {
+      "bidNo": "R26BK01915275-000",
+      "title": "광명시 다회용컵 운영·관리 용역",
+      "agency": "경기도 광명시",
+      "noticeDate": "2026-12-21 09:49:53",
+      "closeDate": "2026-12-28 10:00:00",
+      "price": "90065455",
+      "method": "수의계약",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915275&bidPbancOrd=000"
+    },
+    {
+      "bidNo": "R26BK01916202-000",
+      "title": "2027년 ~ 2028년 남천마리나 경비 및 미화 용역",
+      "agency": "부산관광공사",
+      "noticeDate": "2026-12-21 09:50:07",
+      "closeDate": "2026-12-29 12:00:00",
+      "price": "374142415",
+      "method": "제한경쟁",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916202&bidPbancOrd=000"
+    },
+    {
+      "bidNo": "R26BK01915070-000",
+      "title": "2027학년도 웅촌초등학교 초등방과후 및 도담도담 프로그램 운영 위탁 용역 2단계[규격·가격 동시] 입찰 공고",
+      "agency": "울산광역시강남교육청 웅촌초등학교",
+      "noticeDate": "2026-12-21 09:51:06",
+      "closeDate": "2027-01-11 10:00:00",
+      "price": "122351040",
+      "method": "제한경쟁",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915070&bidPbancOrd=000"
+    },
+    {
+      "bidNo": "R26BK01913893-000",
+      "title": "(긴급)2027년 안산시 민원콜센터 정보통신시스템 유지관리 용역",
+      "agency": "경기도 안산시",
+      "noticeDate": "2026-12-21 09:51:23",
+      "closeDate": "2026-12-29 10:00:00",
+      "price": "133950000",
+      "method": "제한경쟁",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01913893&bidPbancOrd=000"
+    },
+    {
+      "bidNo": "R26BK01911427-000",
+      "title": "2027학년도 검산초등학교 방과후학교 프로그램 운영 용역 2단계(규격, 가격 동시) 입찰공고",
+      "agency": "경기도교육청 경기도파주교육지원청 검산초등학교",
+      "noticeDate": "2026-12-21 09:51:48",
+      "closeDate": "2027-01-04 10:00:00",
+      "price": "88282000",
+      "method": "제한경쟁",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01911427&bidPbancOrd=000"
+    },
+    {
+      "bidNo": "R26BK01914504-001",
+      "title": "[수의시담]2027년 팔달구 근린공원 청결관리용역(2구역)",
+      "agency": "경기도 수원시 팔달구",
+      "noticeDate": "2026-12-21 09:52:46",
+      "closeDate": "2026-12-21 12:00:00",
+      "price": "515881818",
+      "method": "수의계약",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01914504&bidPbancOrd=001"
+    },
+    {
+      "bidNo": "R26BK01916194-000",
+      "title": "2027년 진해슬러지건조시설 고형연료 운반 용역",
+      "agency": "한종산업개발 주식회사",
+      "noticeDate": "2026-12-21 09:53:40",
+      "closeDate": "2026-12-29 15:00:00",
+      "price": "42900000",
+      "method": "제한경쟁",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916194&bidPbancOrd=000"
+    },
+    {
+      "bidNo": "R26BK01916185-000",
+      "title": "원주경찰서 정보화장비 유지보수용역",
+      "agency": "경찰청 강원특별자치도경찰청 원주경찰서",
+      "noticeDate": "2026-12-21 09:53:43",
+      "closeDate": "2026-12-28 14:00:00",
+      "price": "23035455",
+      "method": "수의계약",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916185&bidPbancOrd=000"
+    },
+    {
+      "bidNo": "R26BK01914620-000",
+      "title": "[수의시담]2027년 팔달구 어린이공원 청결관리용역(3구역)",
+      "agency": "경기도 수원시 팔달구",
+      "noticeDate": "2026-12-21 09:53:58",
+      "closeDate": "2026-12-22 16:00:00",
+      "price": "60020000",
+      "method": "수의계약",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01914620&bidPbancOrd=000"
+    },
+    {
+      "bidNo": "R26BK01916096-000",
+      "title": " 2027년 국비지원 발굴조사 사업 콜센터 위탁 용역",
+      "agency": "국가유산진흥원",
+      "noticeDate": "2026-12-21 09:54:49",
+      "closeDate": "2027-01-04 10:00:00",
+      "price": "72199000",
+      "method": "제한경쟁",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916096&bidPbancOrd=000"
+    },
+    {
+      "bidNo": "R26BK01915993-000",
+      "title": "2027년 분당구 육교승강기 청소 용역",
+      "agency": "경기도 성남시 분당구",
+      "noticeDate": "2026-12-21 09:55:05",
+      "closeDate": "2026-12-28 11:00:00",
+      "price": "75656364",
+      "method": "수의계약",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915993&bidPbancOrd=000"
+    },
+    {
+      "bidNo": "R26BK01915829-000",
+      "title": "2027년 군산중앙초 외 15교 승강기 유지관리 용역",
+      "agency": "전북특별자치도교육청 전북특별자치도군산교육지원청",
+      "noticeDate": "2026-12-21 09:55:24",
+      "closeDate": "2026-12-28 12:00:00",
+      "price": "39970909",
+      "method": "수의계약",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915829&bidPbancOrd=000"
+    },
+    {
+      "bidNo": "R26BK01912184-000",
+      "title": "2027학년도 부산정보고 2학년 수학여행 위탁용역 입찰공고",
+      "agency": "부산광역시교육청 부산정보고등학교",
+      "noticeDate": "2026-12-21 09:55:47",
+      "closeDate": "2027-01-05 10:00:00",
+      "price": "76611818",
+      "method": "제한경쟁",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01912184&bidPbancOrd=000"
     }
   ]
 }
